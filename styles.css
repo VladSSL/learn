@@ -322,13 +322,13 @@ details p { padding-bottom: 17px; color: var(--muted); line-height: 1.5; }
 .course-hero { position: relative; min-height: 0; background: #faf6f0; }
 .course-hero::after { display: none; }
 .operator-portrait { position: absolute; inset: 0 0 0 auto; width: 65.85%; height: 100%; object-fit: fill; }
-.course-hero .hero-inner { min-height: 55vw; padding: 2.8vw 0 4.8vw; align-items: stretch; }
+.course-hero .hero-inner { min-height: clamp(44vw, calc(100svh - clamp(58px, 7.3vw, 100px)), 55vw); padding: 2.8vw 0 3.8vw; align-items: stretch; }
 .course-hero .hero-copy { display: flex; flex-direction: column; align-items: flex-start; max-width: none; }
 .eyebrow { border-left: .32em solid var(--accent); padding-left: .68em; font-weight: 600; color: var(--ink); }
 .eyebrow > span { display: none; }
 .course-hero .eyebrow { margin: 0 0 2.4vw; font-size: 2.5vw; font-weight: 500; letter-spacing: -.035em; }
 h1, h2, .brand-text { font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif; font-weight: 900; }
-.course-hero h1 { font-size: 6.25vw; line-height: .96; letter-spacing: -.064em; }
+.course-hero h1 { font-size: 5.65vw; line-height: 1.01; letter-spacing: -.064em; }
 .course-hero .hero-actions { display: flex; margin-top: auto; padding-top: 3vw; }
 .course-hero .button { min-height: 0; gap: 2.2vw; padding: 1.8vw 2.8vw; font-size: 2.4vw; line-height: 1.1; }
 .button-primary { border-radius: 5px; background: linear-gradient(110deg,#ff9e00,#ffb316); }
@@ -357,8 +357,8 @@ h1, h2, .brand-text { font-family: "Arial Black", "Helvetica Neue", Arial, sans-
   .header::after { display: none; }
   .course-hero .hero-inner { width: calc(100% - 32px); padding: 15px 0 24px; min-height: 75vw; }
   .course-hero .eyebrow { font-size: clamp(.79rem, 3.1vw, 1.2rem); margin-bottom: 16px; }
-  .course-hero h1 { font-size: clamp(1.65rem, 6.8vw, 2.75rem); line-height: .99; }
+  .course-hero h1 { font-size: clamp(1.24rem, 6vw, 2.4rem); line-height: .99; }
   .course-hero .button { font-size: max(.85rem, 2.6vw); min-height: 44px; padding: 10px 13px; }
-  .operator-portrait { width: 59%; object-fit: cover; object-position: 64% center; top: 0; }
+  .operator-portrait { width: 54%; object-fit: cover; object-position: 68% center; top: 0; }
   .course-hero .hero-copy { position: relative; z-index: 1; }
 }
