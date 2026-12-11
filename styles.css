@@ -321,7 +321,7 @@ details p { padding-bottom: 17px; color: var(--muted); line-height: 1.5; }
 .header::after { content: ""; position: absolute; right: 0; bottom: 0; width: 3.15%; height: 100%; background: var(--brand); clip-path: polygon(100% 0,100% 100%,0 100%); pointer-events:none; }
 .course-hero { position: relative; min-height: 0; background: #faf6f0; }
 .course-hero::after { display: none; }
-.operator-portrait { position: absolute; inset: 0 0 0 auto; width: 65.85%; height: 100%; object-fit: fill; }
+.operator-portrait { position: absolute; inset: 0 0 0 auto; width: 65.85%; height: 100%; object-fit: cover; object-position: center 24%; clip-path: polygon(18.5% 0, 100% 0, 100% 100%, 0 100%); }
 .course-hero .hero-inner { min-height: clamp(44vw, calc(100svh - clamp(58px, 7.3vw, 100px)), 55vw); padding: 2.8vw 0 3.8vw; align-items: stretch; }
 .course-hero .hero-copy { display: flex; flex-direction: column; align-items: flex-start; max-width: none; }
 .eyebrow { border-left: .32em solid var(--accent); padding-left: .68em; font-weight: 600; color: var(--ink); }
