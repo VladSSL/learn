@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="format-detection" content="telephone=no">
   <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Длительный очный курс по мобильной расточке и наплавке в Екатеринбурге. Практика на станках НПК «Механик» с возможностью трудоустройства.">
   <meta property="og:title" content="Курс по мобильной расточке и наплавке | НПК «Механик»">
@@ -10,8 +11,7 @@
   <meta property="og:image" content="https://vladssl.github.io/learn/assets/workshop.webp">
   <title>Обучение мобильной расточке и наплавке | НПК «Механик»</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=02.4">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=02.5">
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к содержанию</a>
@@ -66,7 +66,7 @@
         <div>
           <p class="eyebrow"><span></span> Условия обучения</p>
           <h2 id="conditions-title">Когда и где<br>проходит курс</h2>
-          <p class="conditions-intro">Занятия очные и платные. Оставьте запрос, чтобы узнать стоимость, продолжительность и даты ближайшей группы.</p>
+          <p class="conditions-intro">Занятия очные и платные. Чтобы узнать стоимость, продолжительность и даты занятий, <a href="#zapis">свяжитесь с отделом продаж</a>.</p>
         </div>
         <div class="conditions-details">
           <div class="address">
@@ -91,30 +91,30 @@
     </section>
 
     <section class="section contact-section" id="zapis" aria-labelledby="contact-title">
-      <div class="wrap contact-grid">
-        <div>
-          <p class="eyebrow"><span></span> Запись на обучение</p>
-          <h2 id="contact-title">Узнайте условия<br>ближайшего набора</h2>
-          <p>Укажите имя и телефон, чтобы отдел продаж мог связаться с вами по поводу курса.</p>
-          <a class="contact-phone" href="tel:+78006008889">8 800 600-88-89</a>
-          <a class="contact-email" href="mailto:info@maspel.ru">info@maspel.ru</a>
-        </div>
-
-        <form class="lead-form" id="lead-form" action="mailto:info@maspel.ru">
-          <div class="form-fields">
-            <label for="lead-name">Имя
-              <input id="lead-name" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" maxlength="100" required>
-            </label>
-            <label for="lead-phone">Телефон
-              <input id="lead-phone" name="phone" type="tel" placeholder="+7 ___ ___-__-__" autocomplete="tel" maxlength="32" required aria-describedby="form-help">
-            </label>
+      <div class="wrap">
+        <p class="eyebrow">Запись на обучение</p>
+        <h2 id="contact-title">Отдел продаж</h2>
+        <div class="sales-contacts">
+          <div>
+            <a class="sales-number" href="tel:+73433455888" aria-label="Позвонить в отдел продаж по номеру +7 (343) 345 58 88">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.9v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72 13 13 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.1 9.91a16 16 0 0 0 6 6l1.27-1.26a2 2 0 0 1 2.11-.45 13 13 0 0 0 2.81.7A2 2 0 0 1 22 16.9Z"/>
+              </svg>
+              +7 (343) 345 58 88
+            </a>
+            <p class="sales-note">Для звонков</p>
           </div>
-          <button class="button button-primary" type="submit">Подготовить письмо</button>
-          <p id="form-help" class="form-note">Откроется письмо в вашем почтовом приложении. Отправьте его, чтобы мы получили запрос.</p>
-          <p class="form-status" id="form-status" role="status" hidden></p>
-          <button class="copy-button" id="copy-request" type="button" hidden>Скопировать текст запроса</button>
-          <noscript><p>Можно написать напрямую на <a href="mailto:info@maspel.ru">info@maspel.ru</a>.</p></noscript>
-        </form>
+          <div>
+            <div class="sales-number">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 3h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-6 4V5a2 2 0 0 1 2-2Z"/>
+                <path d="M7.5 9h9m-9 4h6"/>
+              </svg>
+              <span>+7 961 770 80 80</span>
+            </div>
+            <p class="sales-note"><strong>Важно! Только для сообщений</strong> в WhatsApp, Telegram и MAX</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
